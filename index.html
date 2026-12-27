@@ -4,35 +4,54 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Renjith R. L.</title>
-<meta name="description" content="Renjith R. L. builds Django apps and the HTML and CSS around them. Kerala, India.">
+<meta name="description" content="Renjith R. L. — Web developer in Kerala, India. Online shops, booking systems, healthcare portals and browser tools.">
+<link rel="canonical" href="https://renjith-rl.github.io/">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://renjith-rl.github.io/">
+<meta property="og:site_name" content="Renjith R. L.">
 <meta property="og:title" content="Renjith R. L.">
-<meta property="og:description" content="Django apps, and the HTML and CSS around them. Kerala, India.">
+<meta property="og:description" content="Web developer in Kerala, India. Online shops, booking systems, healthcare portals and browser tools.">
+<meta property="og:image" content="https://renjith-rl.github.io/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dusk light over tall grass, a still from the hero film of Renjith R. L.’s portfolio.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Renjith R. L.">
+<meta name="twitter:description" content="Web developer in Kerala, India. Online shops, booking systems, healthcare portals and browser tools.">
+<meta name="twitter:image" content="https://renjith-rl.github.io/assets/img/og-image.jpg">
 <meta name="theme-color" content="#14100f">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
-<link rel="preload" href="assets/img/hero-poster.jpg" as="image">
-<link rel="preload" href="assets/img/hero-fog.png" as="image">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="preload" as="image" type="image/avif" fetchpriority="high"
+      imagesrcset="assets/img/hero-poster-640.avif 640w, assets/img/hero-poster-960.avif 960w, assets/img/hero-poster-1280.avif 1280w, assets/img/hero-poster-1600.avif 1600w, assets/img/hero-poster-1920.avif 1920w"
+      imagesizes="100vw">
+<link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/Josefin%20Sans-cb10e6831b8a914c6c6e37d2763e0c1d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css?v=41">
 </head>
 <body>
 
 <header class="hero" id="top">
   <div class="hero__media" aria-hidden="true">
-    <video class="hero__video" muted loop playsinline preload="metadata"
-           poster="assets/img/hero-poster.jpg" tabindex="-1">
-      <source src="assets/video/hero-736.mp4" type="video/mp4" data-hi="assets/video/hero-1920.mp4">
-    </video>
+    <picture class="hero__poster">
+      <source type="image/avif"
+              srcset="assets/img/hero-poster-640.avif 640w, assets/img/hero-poster-960.avif 960w, assets/img/hero-poster-1280.avif 1280w, assets/img/hero-poster-1600.avif 1600w, assets/img/hero-poster-1920.avif 1920w"
+              sizes="100vw">
+      <source type="image/webp"
+              srcset="assets/img/hero-poster-640.webp 640w, assets/img/hero-poster-960.webp 960w, assets/img/hero-poster-1280.webp 1280w, assets/img/hero-poster-1600.webp 1600w, assets/img/hero-poster-1920.webp 1920w"
+              sizes="100vw">
+      <img src="assets/img/hero-poster.jpg" width="1024" height="802" alt="" fetchpriority="high" decoding="async">
+    </picture>
+    <video class="hero__video" muted playsinline preload="none" tabindex="-1"
+           disablepictureinpicture disableremoteplayback
+           data-src="assets/video/hero-film.mp4"
+           data-src-mobile="assets/video/hero-film-m.mp4"></video>
+    <div class="hero__grain"></div>
   </div>
 
-  <div class="hero__mist" aria-hidden="true"></div>
   <div class="hero__shade" aria-hidden="true"></div>
-  <div class="hero__loading" aria-hidden="true"><span></span></div>
 
   <h1 class="hero__name" aria-label="Renjith R. L."><span aria-hidden="true">R E N J I T H</span></h1>
-
-  <div class="hero__grain" aria-hidden="true"></div>
 
   <div class="hero__bar">
     <nav class="nav" aria-label="Sections">
@@ -44,9 +63,14 @@
       </div>
     </nav>
 
-    <p class="hero__line">
-      I build Your Dreams.
-    </p>
+    <div class="hero__foot">
+      <p class="hero__line">
+        Web developer in Kerala, India.
+      </p>
+      <a class="hero__scroll" href="#work" aria-label="Scroll down to works" title="Scroll down">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 10.6 11.6 1.8H.4z"/></svg>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -57,86 +81,109 @@
 
       <article class="project">
         <a class="project__media" href="https://resmiscrochet.pythonanywhere.com" target="_blank" rel="noopener noreferrer" aria-label="Open Resmi’s Crochet">
-          <img src="assets/img/work-resmis.jpg" alt="Resmi’s Crochet homepage: a photograph of crochet work above the line “Handcrafted crochet, made to order”." loading="lazy" decoding="async">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-resmis-480.avif 480w, assets/img/work-resmis-720.avif 720w, assets/img/work-resmis-1080.avif 1080w, assets/img/work-resmis-1500.avif 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <source type="image/webp"
+                    srcset="assets/img/work-resmis-480.webp 480w, assets/img/work-resmis-720.webp 720w, assets/img/work-resmis-1080.webp 1080w, assets/img/work-resmis-1500.webp 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <img src="assets/img/work-resmis.jpg" alt="Resmi’s Crochet homepage: a photograph of crochet work above the line “Handcrafted crochet, made to order”." width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
         </a>
         <div class="project__body">
           <h3>Resmi’s Crochet</h3>
           <p class="project__meta">Django, Razorpay, PythonAnywhere</p>
           <p>
-            A shop for a crochet studio. Product pages, a cart, checkout through Razorpay,
-            and the admin screens where orders get marked as packed. Django does the back
-            end and the templates; the CSS is written by hand.
+            An online shop for a handmade crochet studio in Trivandrum. Product and category
+            pages, a cart with Razorpay checkout, customer accounts with wishlists and order
+            tracking, and admin screens for orders and stock alerts.
           </p>
           <a class="link" href="https://resmiscrochet.pythonanywhere.com" target="_blank" rel="noopener noreferrer">resmiscrochet.pythonanywhere.com</a>
         </div>
       </article>
 
       <article class="project">
-        <a class="project__media" href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer">
-          <img src="assets/img/work-devkit.jpg" alt="DevKit: a sidebar of developer tools beside a prompt field reading “What do you need done?”" loading="lazy" decoding="async">
+        <a class="project__media" href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer" aria-label="Open DevKit">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-devkit-480.avif 480w, assets/img/work-devkit-720.avif 720w, assets/img/work-devkit-1080.avif 1080w, assets/img/work-devkit-1500.avif 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <source type="image/webp"
+                    srcset="assets/img/work-devkit-480.webp 480w, assets/img/work-devkit-720.webp 720w, assets/img/work-devkit-1080.webp 1080w, assets/img/work-devkit-1500.webp 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <img src="assets/img/work-devkit.jpg" alt="DevKit: a sidebar listing developer tools beside the heading “Offline · 237 tools” and the question “What do you need done?”" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
         </a>
         <div class="project__body">
           <h3>DevKit</h3>
-          <p class="project__meta">One HTML file, 227 tools, works offline</p>
+          <p class="project__meta">One HTML file, 237 tools, works offline</p>
           <p>
-            My own toolbox: JSON and SQL formatters, a JWT decoder, a regex tester, image
-            and PDF utilities, and a command palette over the lot. It runs in the browser,
-            so files never leave the machine and it keeps working with the network off.
+            A toolbox that runs entirely in the browser: JSON, SQL and HTML formatters, a
+            JWT decoder, a regex tester, image and PDF utilities, and a command palette to
+            find them. It is one HTML file, so it works offline and files never leave the
+            machine.
           </p>
           <a class="link" href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer">renjith-rl.github.io/devkit</a>
         </div>
       </article>
 
       <article class="project">
-        <a class="project__media" href="https://renjith-rl.github.io/FocaQuotes-/" target="_blank" rel="noopener noreferrer" aria-label="Open FocaQuotes">
-          <img src="assets/img/work-focaquotes.jpg" alt="FocaQuotes: the quote “The cautious seldom err.” by Confucius, set in serif over a drifting lavender field of leaves." loading="lazy" decoding="async">
+        <a class="project__media" href="https://renjith-rl.github.io/focaquotes/" target="_blank" rel="noopener noreferrer" aria-label="Open FocaQuotes">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-focaquotes-480.avif 480w, assets/img/work-focaquotes-720.avif 720w, assets/img/work-focaquotes-1080.avif 1080w, assets/img/work-focaquotes-1500.avif 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <source type="image/webp"
+                    srcset="assets/img/work-focaquotes-480.webp 480w, assets/img/work-focaquotes-720.webp 720w, assets/img/work-focaquotes-1080.webp 1080w, assets/img/work-focaquotes-1500.webp 1500w"
+                    sizes="(max-width: 900px) 90vw, 620px">
+            <img src="assets/img/work-focaquotes.jpg" alt="FocaQuotes: the quote “What worries you masters you.” by Haddon Robinson, set in serif over a pale sky, hills and drifting autumn leaves." width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
         </a>
         <div class="project__body">
           <h3>FocaQuotes</h3>
           <p class="project__meta">HTML, CSS, JavaScript</p>
           <p>
-            A quotes site. Every quote takes the whole screen, set large in serif over its
-            own colour, with falling leaves drifting behind it and a button that brings up
-            the next one. Plain JavaScript and CSS animation, no library.
+            A full-screen quote app: one quote at a time over a calm landscape, with
+            optional falling leaves. Move to the next with the arrow button, or leave it
+            running with auto-advance from 10 seconds to 3 minutes. Ambient soundscapes
+            (breeze, rain, tide, drum) and short chimes are built in.
           </p>
-          <a class="link" href="https://renjith-rl.github.io/FocaQuotes-/" target="_blank" rel="noopener noreferrer">renjith-rl.github.io/FocaQuotes-</a>
+          <a class="link" href="https://renjith-rl.github.io/focaquotes/" target="_blank" rel="noopener noreferrer">renjith-rl.github.io/focaquotes</a>
         </div>
       </article>
 
-      <div class="older">
-        <h2 class="h2 h2--small">Older work</h2>
-        <ul class="older__list">
-          <li>
-            <a href="https://renjith-rl.github.io/profile-first/" target="_blank" rel="noopener noreferrer">
-              <span class="older__name">First portfolio</span>
-              <span class="older__note">The 2021 version of this page, kept up because it shows the distance</span>
-            </a>
-          </li>
-        </ul>
+      <div class="more">
+        <div class="more__copy">
+          <p class="more__title">Three more projects, plus older work.</p>
+          <p class="more__sub">The Thrifted Attic, MEDICO.KLU, Policy Claim Check and my 2021 portfolio.</p>
+        </div>
+        <button class="button more__btn" type="button" data-projects-open aria-haspopup="dialog" aria-controls="all-projects">Show all 6 projects</button>
       </div>
     </div>
   </section>
 
   <section class="section section--paper" id="about">
     <div class="wrap">
-      <h2 class="h2 h2--dark">Introduction</h2>
+      <h2 class="h2 h2--dark">About</h2>
 
       <div class="intro">
         <div class="intro__bio">
           <p class="intro__lead">
-            I’m Renjith. I build websites and web apps from Kerala, mostly in Django.
+            I’m Renjith, a web developer in Kerala. I build websites and web apps, mostly
+            with Django and Python.
           </p>
           <p>
-            I’ve been at it since 2021. Most of the work happens behind a login: product
-            lists, orders, permissions, the admin screens that keep a shop running. The
-            public pages sit on top of that, written by hand.
+            Since 2021 I’ve built two Django shops, a healthcare portal with four classmates
+            for my final-year project, a browser toolbox with 237 tools, and a few smaller
+            projects.
           </p>
           <p>
-            I’d rather ship one thing that works than five that half do. If a page needs a
-            framework to be readable, it probably doesn’t need the framework.
+            Most of my back-end work is Django, with HTML, CSS and JavaScript on the front
+            end. I host Django sites on PythonAnywhere and static sites on GitHub Pages.
           </p>
           <p class="intro__status">
-            Taking on freelance work. <a class="link link--dark" href="#contact">Tell me about yours</a>.
+            Available for freelance work. <a class="link link--dark" href="#contact">Get in touch</a>.
           </p>
         </div>
 
@@ -145,7 +192,7 @@
           <dl class="services">
             <div>
               <dt>Website design and build</dt>
-              <dd>Layout, pages and the code behind them, from first sketch to launch.</dd>
+              <dd>Layout, pages and the code behind them, from the first page to launch.</dd>
             </div>
             <div>
               <dt>Back end</dt>
@@ -153,7 +200,7 @@
             </div>
             <div>
               <dt>Front end</dt>
-              <dd>HTML, CSS and JavaScript written by hand, checked on a cheap phone.</dd>
+              <dd>Responsive HTML, CSS and JavaScript.</dd>
             </div>
             <div>
               <dt>Hosting</dt>
@@ -163,13 +210,13 @@
 
           <h3>What I use</h3>
           <ul class="levels">
-            <li><span>Django</span><span>Intermediate</span></li>
-            <li><span>PostgreSQL</span><span>Intermediate</span></li>
-            <li><span>CSS</span><span>Intermediate</span></li>
-            <li><span>Bootstrap</span><span>Intermediate</span></li>
-            <li><span>Tailwind</span><span>Intermediate</span></li>
-            <li><span>JavaScript</span><span>Beginner</span></li>
-            <li><span>Git</span><span>Beginner</span></li>
+            <li><span>Django</span><span class="level level--mid" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Intermediate</span></span></li>
+            <li><span>PostgreSQL</span><span class="level level--mid" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Intermediate</span></span></li>
+            <li><span>CSS</span><span class="level level--mid" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Intermediate</span></span></li>
+            <li><span>Bootstrap</span><span class="level level--mid" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Intermediate</span></span></li>
+            <li><span>Tailwind</span><span class="level level--mid" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Intermediate</span></span></li>
+            <li><span>JavaScript</span><span class="level level--beg" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Beginner</span></span></li>
+            <li><span>Git</span><span class="level level--beg" tabindex="0"><span class="level__bar" aria-hidden="true"></span><span class="level__word">Beginner</span></span></li>
           </ul>
         </div>
       </div>
@@ -180,16 +227,24 @@
     <div class="wrap contact">
       <div class="contact__intro">
         <h2 class="h2">Contact</h2>
-        <p class="contact__lead">Tell me what you’re building.</p>
+        <p class="contact__lead">Tell me what you're building.</p>
         <p>
-          I read everything that comes through the form. If that’s easier, message me on
-          Instagram instead.
+          I read every message sent through the form. If you'd rather not use the form,
+          message me on Instagram or Upwork instead.
         </p>
         <ul class="contact__links">
-          <li><a class="link" href="https://github.com/renjith-rl" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-          <li><a class="link" href="https://www.instagram.com/renjith_raju_r.l" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-          <li><a class="link" href="https://www.linkedin.com/in/renjith-r-l-31b78b34b" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-          <li><a class="link" href="https://www.upwork.com/freelancers/~01bffa51068088e839" target="_blank" rel="noopener noreferrer">Upwork</a></li>
+          <li>
+            <a class="social" href="https://github.com/renjith-rl" target="_blank" rel="noopener noreferrer"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a>
+          </li>
+          <li>
+            <a class="social" href="https://www.instagram.com/renjith_raju_r.l" target="_blank" rel="noopener noreferrer"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a>
+          </li>
+          <li>
+            <a class="social" href="https://www.linkedin.com/in/renjith-r-l-31b78b34b" target="_blank" rel="noopener noreferrer"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+          </li>
+          <li>
+            <a class="social" href="https://www.upwork.com/freelancers/~01bffa51068088e839" target="_blank" rel="noopener noreferrer"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>Upwork</a>
+          </li>
         </ul>
       </div>
 
@@ -198,38 +253,262 @@
         <input type="hidden" name="subject" value="New message from your portfolio">
         <input type="hidden" name="from_name" value="renjith-rl portfolio">
         <input type="checkbox" name="botcheck" class="form__honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="form__trap" aria-hidden="true">
+          <label for="cf-website">Website</label>
+          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
 
-        <label class="field">
-          <span>Your name</span>
-          <input name="name" type="text" placeholder="Renjith" required autocomplete="name">
-        </label>
-        <label class="field">
-          <span>Email</span>
-          <input name="email" type="email" placeholder="you@example.com" required autocomplete="email">
-        </label>
-        <label class="field">
-          <span>Message</span>
-          <textarea name="message" rows="5" placeholder="What are you building?" required></textarea>
-        </label>
+        <div class="field">
+          <label for="cf-name">Your name</label>
+          <input id="cf-name" name="name" type="text" placeholder="Your name" required autocomplete="name" maxlength="80" aria-describedby="cf-name-error">
+          <p class="field__error" id="cf-name-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" placeholder="you@example.com" required autocomplete="email" maxlength="254" inputmode="email" spellcheck="false" autocapitalize="off" aria-describedby="cf-email-error">
+          <p class="field__error" id="cf-email-error" hidden></p>
+        </div>
+        <div class="field">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" placeholder="What are you building?" required minlength="10" maxlength="2000" aria-describedby="cf-message-error"></textarea>
+          <p class="field__meta" aria-hidden="true"><span>10–2,000 characters</span><span data-message-count></span></p>
+          <p class="field__error" id="cf-message-error" hidden></p>
+        </div>
 
         <button class="button" type="submit">Send</button>
         <p class="form__note" role="status" aria-live="polite"></p>
-        <p class="form__privacy">
-          Sent through Web3Forms straight to my inbox. Nothing is stored on this site.
-        </p>
       </form>
     </div>
   </section>
 </main>
 
 <footer class="footer">
+  <picture class="footer__bg" aria-hidden="true">
+    <source media="(max-width: 720px)" type="image/avif" srcset="assets/img/footer-flowers-m.avif">
+    <source media="(max-width: 720px)" type="image/webp" srcset="assets/img/footer-flowers-m.webp">
+    <source media="(max-width: 720px)" srcset="assets/img/footer-flowers-m.jpg">
+    <source type="image/avif"
+            srcset="assets/img/footer-flowers-1280.avif 1280w, assets/img/footer-flowers-1600.avif 1600w, assets/img/footer-flowers-1920.avif 1920w"
+            sizes="100vw">
+    <source type="image/webp" srcset="assets/img/footer-flowers.webp">
+    <img src="assets/img/footer-flowers.jpg" alt="" loading="lazy" decoding="async" width="1920" height="1440">
+  </picture>
   <div class="wrap footer__inner">
-    <p>© 2026 Renjith R. L.</p>
-    <p class="footer__note">You’ve reached the bottom! Now let’s take your project to the top.</p>
-    <p><a class="link" href="#top">Back to top</a></p>
+    <p class="footer__big" data-game-title>Let’s play a game.</p>
+
+    <div class="game" data-game tabindex="0" role="button" aria-label="Flappy bird mini game. Tap, click or press Space to flap. Press Escape to quit.">
+      <canvas class="game__canvas" aria-hidden="true"></canvas>
+      <p class="game__btn game__hint" hidden aria-hidden="true">Tap to play</p>
+      <div class="game__over" hidden role="status" aria-live="polite">
+        <p class="game__over-line">Score <strong data-game-final>0</strong> &nbsp;·&nbsp; Best <strong data-game-best>0</strong></p>
+        <p class="game__btn" aria-hidden="true">Tap to retry</p>
+      </div>
+    </div>
+
+    <div class="footer__base">
+      <p>© 2026 Renjith R. L.</p>
+      <p class="footer__note">Kerala, India</p>
+      <a class="footer__top" href="#top" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1.4 11.6 10.2H.4z"/></svg>
+      </a>
+    </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js" defer></script>
+<dialog class="drawer" id="all-projects" aria-labelledby="all-projects-title">
+  <div class="drawer__head">
+    <div>
+      <p class="drawer__kicker">6 projects</p>
+      <h2 class="drawer__title" id="all-projects-title">All projects</h2>
+    </div>
+    <button class="drawer__close" type="button" data-projects-close aria-label="Close all projects" autofocus>
+      <svg class="icon" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.6 2.6l6.8 6.8M9.4 2.6 2.6 9.4"/></svg>
+    </button>
+  </div>
+
+  <div class="drawer__scroll" tabindex="-1">
+    <ol class="plist">
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://resmiscrochet.pythonanywhere.com" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-resmis-480.avif 480w, assets/img/work-resmis-720.avif 720w, assets/img/work-resmis-1080.avif 1080w, assets/img/work-resmis-1500.avif 1500w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-resmis-480.webp 480w, assets/img/work-resmis-720.webp 720w, assets/img/work-resmis-1080.webp 1080w, assets/img/work-resmis-1500.webp 1500w"
+                    sizes="208px">
+            <img src="assets/img/work-resmis.jpg" alt="" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">01</span>
+            <h3 class="plist__name"><a href="https://resmiscrochet.pythonanywhere.com" target="_blank" rel="noopener noreferrer">Resmi’s Crochet</a></h3>
+          </div>
+          <p class="plist__meta">E-commerce · Django, Razorpay, PythonAnywhere</p>
+          <p class="plist__text">
+            An online shop for a handmade crochet studio in Trivandrum: product and category
+            pages, a cart with Razorpay checkout, customer accounts with wishlists and order
+            tracking, plus admin screens for orders and stock alerts.
+          </p>
+          <a class="link" href="https://resmiscrochet.pythonanywhere.com" target="_blank" rel="noopener noreferrer">resmiscrochet.pythonanywhere.com</a>
+        </div>
+      </li>
+
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-devkit-480.avif 480w, assets/img/work-devkit-720.avif 720w, assets/img/work-devkit-1080.avif 1080w, assets/img/work-devkit-1500.avif 1500w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-devkit-480.webp 480w, assets/img/work-devkit-720.webp 720w, assets/img/work-devkit-1080.webp 1080w, assets/img/work-devkit-1500.webp 1500w"
+                    sizes="208px">
+            <img src="assets/img/work-devkit.jpg" alt="" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">02</span>
+            <h3 class="plist__name"><a href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer">DevKit</a></h3>
+          </div>
+          <p class="plist__meta">Developer tools · HTML, CSS, JavaScript · works offline</p>
+          <p class="plist__text">
+            A browser toolbox of 237 developer tools — formatters, converters, a JWT decoder,
+            regex tester, image and PDF utilities — with search and a command palette. One
+            HTML file, no install, works offline.
+          </p>
+          <a class="link" href="https://renjith-rl.github.io/devkit/" target="_blank" rel="noopener noreferrer">renjith-rl.github.io/devkit</a>
+        </div>
+      </li>
+
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://renjith-rl.github.io/focaquotes/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-focaquotes-480.avif 480w, assets/img/work-focaquotes-720.avif 720w, assets/img/work-focaquotes-1080.avif 1080w, assets/img/work-focaquotes-1500.avif 1500w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-focaquotes-480.webp 480w, assets/img/work-focaquotes-720.webp 720w, assets/img/work-focaquotes-1080.webp 1080w, assets/img/work-focaquotes-1500.webp 1500w"
+                    sizes="208px">
+            <img src="assets/img/work-focaquotes.jpg" alt="" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">03</span>
+            <h3 class="plist__name"><a href="https://renjith-rl.github.io/focaquotes/" target="_blank" rel="noopener noreferrer">FocaQuotes</a></h3>
+          </div>
+          <p class="plist__meta">Web app · HTML, CSS, JavaScript</p>
+          <p class="plist__text">
+            A full-screen quote app: one quote at a time over a calm landscape with drifting
+            autumn leaves, ambient soundscapes (breeze, rain, tide, drum), short chimes and
+            auto-advance from 10 seconds to 3 minutes.
+          </p>
+          <a class="link" href="https://renjith-rl.github.io/focaquotes/" target="_blank" rel="noopener noreferrer">renjith-rl.github.io/focaquotes</a>
+        </div>
+      </li>
+
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://pythonrenjith.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-thrifted-480.avif 480w, assets/img/work-thrifted-720.avif 720w, assets/img/work-thrifted-1080.avif 1080w, assets/img/work-thrifted-1500.avif 1500w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-thrifted-480.webp 480w, assets/img/work-thrifted-720.webp 720w, assets/img/work-thrifted-1080.webp 1080w, assets/img/work-thrifted-1500.webp 1500w"
+                    sizes="208px">
+            <img src="assets/img/work-thrifted.jpg" alt="" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">04</span>
+            <h3 class="plist__name"><a href="https://pythonrenjith.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">The Thrifted Attic</a></h3>
+          </div>
+          <p class="plist__meta">E-commerce · Django, PythonAnywhere</p>
+          <p class="plist__text">
+            An online thrift shop for second-hand clothes, sorted into fourteen categories
+            from T-shirts and hoodies to cargos and sneakers. Product pages, a cart, customer
+            sign-up and login, and a WhatsApp button for questions.
+          </p>
+          <a class="link" href="https://pythonrenjith.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">pythonrenjith.pythonanywhere.com</a>
+        </div>
+      </li>
+
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://medicoklu.pythonanywhere.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-medico-480.avif 480w, assets/img/work-medico-720.avif 720w, assets/img/work-medico-1080.avif 1080w, assets/img/work-medico-1500.avif 1500w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-medico-480.webp 480w, assets/img/work-medico-720.webp 720w, assets/img/work-medico-1080.webp 1080w, assets/img/work-medico-1500.webp 1500w"
+                    sizes="208px">
+            <img src="assets/img/work-medico.jpg" alt="" width="1500" height="728" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">05</span>
+            <h3 class="plist__name"><a href="https://medicoklu.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">MEDICO.KLU</a></h3>
+          </div>
+          <p class="plist__meta">Healthcare portal · Django, PythonAnywhere · final-year team project</p>
+          <p class="plist__text">
+            A healthcare portal built with four classmates for our final-year project.
+            Patients book appointments, keep prescriptions and records in one place, message
+            their doctor and use the Symptom AI checker. Doctors get their own dashboard, and
+            an admin verifies each doctor before listing them.
+          </p>
+          <a class="link" href="https://medicoklu.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">medicoklu.pythonanywhere.com</a>
+        </div>
+      </li>
+
+      <li class="plist__item">
+        <a class="plist__thumb" href="https://github.com/renjith-rl/groundedornot" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+          <picture>
+            <source type="image/avif"
+                    srcset="assets/img/work-policy-480.avif 480w, assets/img/work-policy-720.avif 720w, assets/img/work-policy-1120.avif 1120w"
+                    sizes="208px">
+            <source type="image/webp"
+                    srcset="assets/img/work-policy-480.webp 480w, assets/img/work-policy-720.webp 720w, assets/img/work-policy-1120.webp 1120w"
+                    sizes="208px">
+            <img src="assets/img/work-policy.jpg" alt="" width="1120" height="560" loading="lazy" decoding="async">
+          </picture>
+        </a>
+        <div class="plist__main">
+          <div class="plist__top">
+            <span class="plist__num" aria-hidden="true">06</span>
+            <h3 class="plist__name"><a href="https://github.com/renjith-rl/groundedornot" target="_blank" rel="noopener noreferrer">Policy Claim Check</a></h3>
+          </div>
+          <p class="plist__meta">Python tool · standard library only · GitHub</p>
+          <p class="plist__text">
+            A small local tool for checking AI-written customer-support answers. Give it a
+            policy document and an answer: it splits the answer into claims and labels each
+            one supported, partial, unsupported or contradicted, with the policy sentence it
+            was compared against.
+          </p>
+          <a class="link" href="https://github.com/renjith-rl/groundedornot" target="_blank" rel="noopener noreferrer">github.com/renjith-rl/groundedornot</a>
+        </div>
+      </li>
+    </ol>
+
+    <div class="drawer__older">
+      <h3 class="drawer__sub">Older work</h3>
+      <ul class="older__list">
+        <li>
+          <a href="https://renjith-rl.github.io/profile-first/" target="_blank" rel="noopener noreferrer">
+            <span class="older__name">First portfolio</span>
+            <span class="older__note">The 2021 version of this site</span>
+          </a>
+        </li>
+      </ul>
+      <p class="drawer__more"><a class="social" href="https://github.com/renjith-rl" target="_blank" rel="noopener noreferrer"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>More on GitHub</a></p>
+    </div>
+  </div>
+</dialog>
+
+<script src="assets/js/main.js?v=23" defer></script>
+<script src="assets/js/projects.js?v=2" defer></script>
 </body>
 </html>

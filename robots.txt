@@ -1,1 +1,4 @@
-portfolio of renjith r.l
+User-agent: *
+Allow: /
+
+Sitemap: https://renjith-rl.github.io/sitemap.xml
